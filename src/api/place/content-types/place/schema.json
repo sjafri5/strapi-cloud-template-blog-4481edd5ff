@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "places",
+  "info": {
+    "displayName": "Place",
+    "singularName": "place",
+    "pluralName": "places",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}
